@@ -5,143 +5,117 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>隐私政策 / Privacy Policy - Aether Launcher</title>
     <style>
-        body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; max-width: 800px; margin: 0 auto; padding: 20px; line-height: 1.6; color: #333; }
-        h1 { border-bottom: 2px solid #6B5BFF; padding-bottom: 10px; }
-        h2 { color: #6B5BFF; margin-top: 30px; }
-        .lang-toggle { text-align: right; margin-bottom: 20px; }
-        .lang-toggle a { color: #6B5BFF; text-decoration: none; font-weight: bold; }
-        .section { margin-bottom: 20px; }
-        .en { display: none; }
-        .updated { color: #888; font-size: 14px; }
-    </style>
-    <script>
-        function toggleLang(lang) {
-            document.querySelectorAll('.zh').forEach(el => el.style.display = lang === 'zh' ? 'block' : 'none');
-            document.querySelectorAll('.en').forEach(el => el.style.display = lang === 'en' ? 'block' : 'none');
+        :root { color-scheme: light dark; }
+        body { background: #fff; color: #202332; font: 1rem/1.65 system-ui, sans-serif; max-width: 44rem; margin: 0 auto; padding: 0 1.1rem 2rem; overflow-wrap: anywhere; }
+        h1, h2 { line-height: 1.3; }
+        h1 { font-size: 1.65rem; margin: .5rem 0; }
+        h2 { font-size: 1.22rem; margin: 1.7rem 0 .45rem; }
+        p, ul { margin: .55rem 0; }
+        ul { padding-inline-start: 1.25rem; }
+        li { margin-bottom: .6rem; }
+        a { color: #4334ad; text-underline-offset: .17em; }
+        nav { border-bottom: 1px solid #8b8b98; }
+        nav a { display: inline-block; padding: .8rem .8rem .8rem 0; }
+        .updated { color: #545766; font-size: .94rem; }
+        .en { margin-top: 3rem; }
+        @media (prefers-color-scheme: dark) {
+            body { background: #15151e; color: #f4f4fa; }
+            a { color: #c6bdff; }
+            .updated { color: #c5c5d3; }
         }
-    </script>
+    </style>
 </head>
 <body>
+<main>
+<div class="zh" id="zh" lang="zh-CN">
+<nav aria-label="语言"><a href="#zh">中文</a><a href="#en" lang="en">English</a></nav>
+<h1>以太桌面隐私政策</h1>
+<p class="updated">Aether Launcher 3.5.0 · 2026 年 12 月 29 日更新</p>
+<p>以太桌面在设备上处理应用列表、桌面搜索和布局。你可以不开启天气、通知使用权或使用与诊断，继续查找和打开应用。下文说明哪些数据保存在本机，以及何时会传给其他服务。</p>
 
-<div class="lang-toggle">
-    <a href="javascript:toggleLang('zh')">中文</a> | <a href="javascript:toggleLang('en')">English</a>
-</div>
-
-<!-- 中文版 -->
-<div class="zh">
-<h1>以太桌面 - 隐私政策</h1>
-<p class="updated">最后更新：2026年12月24日</p>
-
-<div class="section">
-<h2>概述</h2>
-<p>以太桌面（Aether Launcher）是一款 Android 桌面启动器应用。我们高度重视您的隐私。本隐私政策说明了我们的应用如何处理您的信息。</p>
-</div>
-
-<div class="section">
-<h2>数据收集与使用</h2>
-<p><strong>桌面功能在设备上处理应用列表、搜索和通知。3.1.0 起，可选的购买及激励广告功能使用下方列出的 Google 服务。</strong></p>
-<p>应用在本地设备上存储以下数据，仅用于改善您的使用体验：</p>
+<h2>本机数据与权限</h2>
 <ul>
-    <li><strong>应用使用统计</strong>：记录每个应用的启动次数和最近启动时间，用于智能排序（常用应用优先展示）。此数据仅存储在您设备本地的 SharedPreferences 中。</li>
-    <li><strong>用户偏好设置</strong>：包括主题颜色、动画参数、视图模式等个性化配置。</li>
-    <li><strong>搜索历史</strong>：搜索关键词仅存储在设备本地，用于便捷搜索。</li>
+    <li>桌面读取 Android 允许显示的应用、图标和资料信息，用于搜索、排序和启动。设备会保存文件夹、分类、快捷栏、主题和手势设置。选择壁纸时，桌面读取你选的图片并交给系统设置。卸载快捷操作需经系统确认。</li>
+    <li>启动次数、最近启动时间和每日计数用于排序、近期应用和使用统计。搜索历史记住最近启动的最多 10 个应用的标识，可逐项移除。输入的桌面搜索文字不会写入这份历史。</li>
+    <li>智能推荐默认关闭。开启后，推荐功能在本机记录应用标识和启动时间，按最近 28 天的记录排序。切回“最近使用”可停止新增推荐记录。选择“清空推荐数据”可删除推荐记录和排除项，常规使用统计另行保存。</li>
+    <li>隐藏应用名单和 PIN 验证信息保存在本机。若选择设备认证，由 Android 核验身份。隐藏设置只控制以太桌面内的显示和访问。</li>
+    <li>可选的通知使用权允许桌面访问通知，包括可能含有私人信息的内容。桌面在本机利用通知标识、来源应用和媒体会话显示角标及播放控制。你可在 Android 设置中撤销权限。</li>
 </ul>
-</div>
 
-<div class="section">
-<h2>权限说明</h2>
-<ul>
-    <li>可选的通知使用权用于在设备上显示角标和媒体控制。系统可能允许读取通知内容，您可在系统设置中随时关闭。网络和结算权限用于广告、同意管理和购买。</li>
-    <li><strong>SET_WALLPAPER</strong>：用于设置系统壁纸。</li>
-    <li><strong>REQUEST_DELETE_PACKAGES</strong>：用于提供应用卸载快捷入口（需用户确认）。</li>
-</ul>
-</div>
+<h2>桌面搭配卡与体验</h2>
+<p>搭配卡在本机生成，使用内置插画、主题名、布局名和指向 Google Play 的二维码。卡片不含你的真实应用图标、应用清单、壁纸或通知。</p>
+<p>点“分享搭配卡”时，桌面会在缓存中生成图片，交给系统分享面板，并附上搭配说明和商店链接。你选择的应用可临时读取该图片，也可能保存副本。以太桌面不读取收件人名单，不核实送达或对方安装情况。再次导出时，桌面会尝试清理超过 24 小时的旧卡图。也可在 Android 设置中清除本应用缓存。</p>
+<p>制卡后，符合条件的用户可主动领取一次 48 小时全主题体验。分享自愿，无需购买，不会自动续费。领取状态和有效期保存在本机，用于计算剩余时间及防止本次安装重复领取。</p>
 
-<div class="section">
-<h2>第三方服务</h2>
-<p>桌面上的横幅广告由 Google AdMob 提供；您可以主动观看 Google AdMob 激励广告，完成后获得 6 小时免广告时间，在此期间不展示横幅广告。不观看广告也能免费使用全部布局。Google 移动广告 SDK 可能收集和共享 IP 地址（可推断大致位置）、应用互动和广告观看记录、诊断信息以及广告 ID 等设备或账号标识符，用于广告投放、分析与防欺诈。数据传输经过加密。在适用地区，请在广告请求前按提示选择同意选项，并可在“无广告桌面”面板中调整广告隐私选项。详见 <a href="https://policies.google.com/technologies/partner-sites">Google 如何使用合作伙伴数据</a>。</p>
-<p>永久去广告通过 Google Play 结算，是一次性购买；购买后将永久移除所有布局的横幅广告。Google Play 处理付款，并向应用提供购买记录用于验签和恢复权益（此前已购买永久解锁魔方的用户也可通过“恢复购买”获得永久去广告权益）。应用在设备上保存免广告截止时间和去广告购买状态，不接收银行卡信息。卸载不会取消已完成的购买。详见 <a href="https://policies.google.com/privacy">Google 隐私政策</a>。</p>
-</div>
+<h2>配置导出与系统备份</h2>
+<p>你可以将桌面配置导出到系统文件选择器中指定的位置。<strong>导出文件未加密。</strong>文件可包含个人资料中可见的应用标识、文件夹和分类名称、置顶位置、快捷栏、手势及外观。不会导出隐藏应用名单、其他资料中的应用、PIN、使用历史、购买和体验记录、权限或个人图片。请留意自定义名称中可能含有的个人信息。</p>
+<p>如果你选择云盘，文件会交给相应服务。可在保存位置删除导出文件。另按系统备份和换机设置，Android 可能备份或迁移桌面偏好和应用使用统计。应用为系统备份指定的范围不包括搜索历史、隐藏名单、PIN 和推荐记录。</p>
 
-<div class="section">
-<h2>数据安全</h2>
-<p>桌面本地数据受 Android 沙盒保护。根据系统设置，偏好和应用使用统计可能通过 Android 备份或迁移。卸载会移除本机应用数据。Google 服务的数据保留和删除遵循其隐私政策。</p>
-</div>
+<h2>可选天气卡</h2>
+<p>手动搜索城市无需定位权限。城市名会交给 Android 地理编码服务查询，查不到时可使用内置城市库。选择自动城市并允许定位后，桌面在使用期间取得大致位置，交给 Android 地理编码服务解析城市。该服务可能联网。只有你主动选择 IP 估算时，桌面才向 FreeIPAPI 发起请求，该服务可看到你的 IP 地址并返回候选城市供确认。</p>
+<p>选定城市后，桌面通过 HTTPS 将城市经纬度保留两位小数后发送给 <a href="https://api.met.no/doc/TermsOfService">MET Norway</a> 获取预报。服务可看到查询坐标和 IP 地址。城市和预报缓存在本机。清除所选城市可停止更新并删除本机城市和预报缓存。定位权限可在 Android 设置中撤销。</p>
 
-<div class="section">
+<h2>使用与诊断</h2>
+<p>“桌面设置”中的“使用与诊断”默认关闭，你可以随时开启或关闭。开启后，Google Firebase Analytics、Crashlytics、Performance Monitoring 和 Remote Config 会处理安装或会话标识、设备及应用版本、网络信息、由 IP 推断的大致位置、功能互动、页面停留时长、购买事件、崩溃堆栈和性能指标，用于了解使用情况、排查问题和获取功能配置。</p>
+<p>例如，制卡、领取和打开分享面板可分别计为一次功能互动。桌面自定义统计事件不包含卡片图片、收件人、应用清单、搜索文字、通知正文、备份内容或订单凭据。关闭诊断不影响已获得的权益，也不会删除已提交的报告。数据保留方式因服务而异，见 <a href="https://firebase.google.com/support/privacy">Firebase 隐私说明</a>。</p>
+
+<h2>购买和旧版广告服务</h2>
+<p>Google Play 处理 Pro 订阅和一次买断，并提供购买记录用于核验和恢复权益。桌面在本机保存授权状态，不接收银行卡资料。卸载不会取消订阅。订阅可在 Google Play 中管理。详见 <a href="https://policies.google.com/privacy">Google 隐私政策</a>。</p>
+<p>自 3.4.5 起，桌面不再提供横幅或激励广告。仅在含广告的旧版中，Google AdMob 可能为广告投放、分析及防欺诈处理 IP 地址、推断的大致位置、应用与广告互动、诊断信息、广告 ID 等标识符。详见 <a href="https://policies.google.com/technologies/partner-sites">Google 如何使用合作伙伴数据</a>。</p>
+
+<h2>保留与删除</h2>
+<p>应用私有数据由 Android 沙盒隔离。除上述可单独清理或更新的数据外，本机记录通常保留至清除应用存储空间或卸载。这样做会丢失本机设置和体验记录。系统备份、已导出的文件、接收应用保存的副本和已提交给外部服务的数据需分别管理。外部服务按各自的保留和删除规则处理数据。</p>
+
 <h2>儿童隐私</h2>
-<p>本应用不专门面向 13 岁以下的儿童，也不会有意收集儿童的个人信息。</p>
+<p>本应用不专门面向 13 岁以下儿童，也不会有意收集儿童的个人信息。</p>
+<h2>政策更新与联系</h2>
+<p>政策更新时会注明修订日期。有关隐私或数据删除的问题，请联系 xbstyles@gmail.com。</p>
 </div>
 
-<div class="section">
-<h2>隐私政策变更</h2>
-<p>如果我们更新此隐私政策，将在此页面发布更新。建议您定期查看。</p>
-</div>
+<div class="en" id="en" lang="en">
+<nav aria-label="Language"><a href="#zh" lang="zh-CN">中文</a><a href="#en">English</a></nav>
+<h1>Aether Launcher Privacy Policy</h1>
+<p class="updated">Aether Launcher 3.5.0 · Updated December 29, 2026</p>
+<p>Aether processes the app list, home screen searches and layouts on your device. You can find and open apps without enabling weather, notification access or usage diagnostics. This policy explains what stays on your device and when other services receive data.</p>
 
-<div class="section">
-<h2>联系我们</h2>
-<p>如有任何关于隐私的问题，请通过以下方式联系我们：</p>
-<p>Email: xbstyles@gmail.com</p>
-</div>
-</div>
-
-<!-- English Version -->
-<div class="en">
-<h1>Aether Launcher - Privacy Policy</h1>
-<p class="updated">Last updated: December 24, 2026</p>
-
-<div class="section">
-<h2>Overview</h2>
-<p>Aether Launcher is an Android home screen launcher application. We take your privacy seriously. This privacy policy explains how our app handles your information.</p>
-</div>
-
-<div class="section">
-<h2>Data Collection and Use</h2>
-<p><strong>App lists, searches and notifications are processed on your device. From version 3.1.0, optional purchases and rewarded ads use the Google services described below.</strong></p>
-<p>The app stores the following data locally on your device solely to improve your experience:</p>
+<h2>On-device data and permissions</h2>
 <ul>
-    <li><strong>App Usage Statistics</strong>: Records launch count and last launch time for each app, used for smart sorting (frequently used apps appear first). This data is stored only in SharedPreferences on your device.</li>
-    <li><strong>User Preferences</strong>: Including theme colors, animation parameters, view mode, and other personalization settings.</li>
-    <li><strong>Search History</strong>: Search keywords are stored locally on your device for convenient searching.</li>
+    <li>Aether reads apps, icons and profile information made available by Android to find, sort and launch apps. It saves folders, categories, Quick access, themes and gestures on your device. When you set a wallpaper, Aether reads the image you choose and passes it to Android. Uninstall shortcuts require system confirmation.</li>
+    <li>Launch counts, last launch times and daily totals support sorting, recent apps and usage statistics. Search history stores identifiers for up to 10 recently opened apps. You can remove individual entries. Text typed into the home screen search field is not saved in that history.</li>
+    <li>Smart suggestions are off by default. When enabled, they record app identifiers and launch times locally and use the last 28 days of activity for ranking. Switch to Recent apps to stop adding suggestion records. Clear suggestion data removes those records and exclusions. General usage statistics are stored separately.</li>
+    <li>Hidden app lists and PIN verification data stay on the device. If you choose device authentication, Android verifies your identity. Hiding an app affects visibility and access only within Aether.</li>
+    <li>Optional notification access lets Aether read notifications, which may contain private information. It uses notification identifiers, source apps and media sessions locally for badges and playback controls. You can revoke access in Android settings.</li>
 </ul>
-</div>
 
-<div class="section">
-<h2>Permissions</h2>
-<ul>
-    <li>Optional notification access allows on-device badges and media controls and may expose notification contents. Revoke it in Android settings at any time. Network and billing permissions support ads, consent and purchases.</li>
-    <li><strong>SET_WALLPAPER</strong>: Used to set the system wallpaper.</li>
-    <li><strong>REQUEST_DELETE_PACKAGES</strong>: Provides a shortcut to uninstall apps (requires user confirmation).</li>
-</ul>
-</div>
+<h2>Style cards and theme trials</h2>
+<p>Aether creates cards locally using built-in artwork, theme and layout names, and a QR code linking to Google Play. Cards exclude your actual app icons, app list, wallpaper and notifications.</p>
+<p>When you tap Share card, Aether caches an image and passes it to the Android share sheet with setup instructions and a store link. The app you select can read the image temporarily and may save a copy. Aether does not read recipient lists or check delivery or installs. On subsequent exports, Aether attempts to remove cached card images older than 24 hours. You can also clear the app cache in Android settings.</p>
+<p>After making a card, eligible users can claim a one-time 48-hour trial of all themes. Sharing is optional. No purchase is required and the trial does not renew. Aether stores the claim status and expiry locally to calculate time left and prevent repeat claims during this installation.</p>
 
-<div class="section">
-<h2>Third-Party Services</h2>
-<p>Banner ads on the home screen are served by Google AdMob. You can choose to watch a Google AdMob rewarded ad to get 6 hours ad-free, during which banners are hidden. All layouts work for free without watching ads. The Google Mobile Ads SDK may collect and share IP addresses (which can indicate approximate location), app interactions and ad views, diagnostic data, and device or account identifiers such as the advertising ID for advertising, analytics and fraud prevention. Data is encrypted in transit. Where required, you can make consent choices before requesting ads and revisit ad privacy options in the Ad-free home screen panel. See <a href="https://policies.google.com/technologies/partner-sites">how Google uses partner data</a>.</p>
-<p>Permanent ad removal is a one-time purchase processed by Google Play and removes banner ads from every layout permanently. Google Play processes payments and supplies purchase records for verification and restoration (previous permanent Cube purchases can also restore ad-free access). The launcher stores the ad-free expiry time and purchase status locally and does not receive your card details. Uninstalling does not cancel a completed purchase. See the <a href="https://policies.google.com/privacy">Google Privacy Policy</a>.</p>
-</div>
+<h2>Exported settings and Android backups</h2>
+<p>You can export your setup to a location you select in the system file picker. <strong>The exported file is unencrypted.</strong> It may include identifiers of visible apps in your personal profile, folder and category names, pinned positions, Quick access, gestures and appearance settings. It excludes hidden app lists, apps in other profiles, PINs, usage history, purchase and trial records, permissions and personal images. Custom names may contain personal information.</p>
+<p>If you choose cloud storage, that provider receives the file. Delete exported files where you saved them. Separately, Android may back up or transfer launcher preferences and app usage statistics depending on system settings. The Android backup rules exclude search history, hidden app lists, PINs and suggestion records.</p>
 
-<div class="section">
-<h2>Data Security</h2>
-<p>Android protects local launcher data in the app sandbox. Preferences and app usage statistics may be backed up or transferred by Android depending on system settings. Uninstalling removes local app data. Google retains and deletes service data according to its privacy policy.</p>
-</div>
+<h2>Optional weather card</h2>
+<p>Manual city search requires no location permission. Aether passes your city query to the Android geocoding service and can fall back to a built-in city index. If you enable automatic city selection and grant permission, Aether obtains your approximate location while in use and asks Android to resolve it to a city. The geocoding service may use the network. Only when you request an IP estimate does Aether contact FreeIPAPI, which sees your IP address and returns a suggested city for confirmation.</p>
+<p>After a city is selected, Aether sends its coordinates rounded to two decimal places over HTTPS to <a href="https://api.met.no/doc/TermsOfService">MET Norway</a> for forecasts. The service can see the requested coordinates and your IP address. Aether caches the city and forecasts locally. Clear the city to stop updates and remove the cached city and forecasts. You can revoke location permission in Android settings.</p>
 
-<div class="section">
-<h2>Children's Privacy</h2>
-<p>This app is not specifically directed at children under 13 and does not knowingly collect personal information from children.</p>
-</div>
+<h2>Usage and diagnostics</h2>
+<p>Usage &amp; diagnostics is off by default. You can turn it on or off in Home settings. When enabled, Google Firebase Analytics, Crashlytics, Performance Monitoring and Remote Config process installation or session identifiers, device and app versions, network information, approximate location inferred from IP, feature interactions, time on screen, purchase events, crash traces and performance metrics. These help measure usage, diagnose issues and retrieve feature settings.</p>
+<p>For example, creating a card, claiming a trial and opening the share sheet can each count as a separate interaction. Custom analytics events exclude card images, recipients, app lists, search text, notification contents, backup contents and purchase credentials. Turning off diagnostics preserves existing entitlements and does not delete reports already submitted. Retention varies by service. See <a href="https://firebase.google.com/support/privacy">Firebase privacy information</a>.</p>
 
-<div class="section">
-<h2>Changes to This Policy</h2>
-<p>If we update this privacy policy, changes will be posted on this page. We recommend checking periodically.</p>
-</div>
+<h2>Purchases and advertising in older versions</h2>
+<p>Google Play processes Pro subscriptions and one-time purchases and supplies purchase records for verification and restoration. Aether stores entitlement status locally and does not receive payment card details. Uninstalling the app does not cancel subscriptions. Manage subscriptions in Google Play. See the <a href="https://policies.google.com/privacy">Google Privacy Policy</a>.</p>
+<p>Since version 3.4.5, Aether no longer serves banner or rewarded ads. Only in older versions with ads, Google AdMob may process IP addresses, inferred approximate location, app and ad interactions, diagnostics and identifiers such as the advertising ID for ad delivery, analysis and fraud prevention. See <a href="https://policies.google.com/technologies/partner-sites">how Google uses partner data</a>.</p>
 
-<div class="section">
-<h2>Contact Us</h2>
-<p>If you have any privacy-related questions, please contact us at:</p>
-<p>Email: xbstyles@gmail.com</p>
-</div>
-</div>
+<h2>Retention and deletion</h2>
+<p>Android isolates private app data in its sandbox. Apart from the controls and updates described above, local records generally remain until you clear app storage or uninstall Aether. Doing so removes local settings and trial records. System backups, exported files, copies saved by receiving apps and data already sent to external services must be managed separately. External services follow their own retention and deletion policies.</p>
 
+<h2>Children’s privacy</h2>
+<p>This app is not specifically directed at children under 13 and does not knowingly collect children’s personal information.</p>
+<h2>Updates and contact</h2>
+<p>Policy updates carry a revision date. For privacy questions or deletion requests, contact xbstyles@gmail.com.</p>
+</div>
+</main>
 </body>
 </html>
