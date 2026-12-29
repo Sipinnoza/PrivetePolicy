@@ -28,7 +28,7 @@
 <body>
 <main>
 <div class="zh" id="zh" lang="zh-CN">
-<nav aria-label="语言"><a href="#zh">中文</a><a href="#en" lang="en">English</a></nav>
+<nav aria-label="语言"><a href="#zh">中文</a><a href="#en" lang="en">English</a><a href="#invites-zh">邀请奖励</a><a href="#delete-invites-zh">删除邀请数据</a></nav>
 <h1>以太桌面隐私政策</h1>
 <p class="updated">Aether Launcher 3.5.0 · 2026 年 12 月 29 日更新</p>
 <p>以太桌面在设备上处理应用列表、桌面搜索和布局。你可以不开启天气、通知使用权或使用与诊断，继续查找和打开应用。下文说明哪些数据保存在本机，以及何时会传给其他服务。</p>
@@ -44,8 +44,21 @@
 
 <h2>桌面搭配卡与体验</h2>
 <p>搭配卡在本机生成，使用内置插画、主题名、布局名和指向 Google Play 的二维码。卡片不含你的真实应用图标、应用清单、壁纸或通知。</p>
-<p>点“分享搭配卡”时，桌面会在缓存中生成图片，交给系统分享面板，并附上搭配说明和商店链接。你选择的应用可临时读取该图片，也可能保存副本。以太桌面不读取收件人名单，不核实送达或对方安装情况。再次导出时，桌面会尝试清理超过 24 小时的旧卡图。也可在 Android 设置中清除本应用缓存。</p>
-<p>制卡后，符合条件的用户可主动领取一次 48 小时全主题体验。分享自愿，无需购买，不会自动续费。领取状态和有效期保存在本机，用于计算剩余时间及防止本次安装重复领取。</p>
+<p>点“分享搭配卡”时，桌面会在缓存中生成图片，交给系统分享面板，并附上搭配说明和商店链接。你选择的应用可临时读取该图片，也可能保存副本。以太桌面不读取收件人名单，也不核实消息是否送达。普通卡没有邀请码，不用于核验好友安装。再次导出时，桌面会尝试清理超过 24 小时的旧卡图。也可在 Android 设置中清除本应用缓存。</p>
+<p>制作普通搭配卡后，符合条件的用户可主动领取一次 48 小时全主题体验。分享自愿，无需购买，不会自动续费。领取状态和有效期保存在本机，用于计算剩余时间及防止本次安装重复领取。</p>
+
+<h2 id="invites-zh">可选的好友邀请奖励</h2>
+<p><strong>仅在支持邀请奖励的版本中提供。</strong>你可以跳过邀请，继续使用桌面、制作普通搭配卡和领取符合条件的制卡体验。邀请与“使用与诊断”分别选择。邀请功能不读取应用列表、通讯录或广告 ID。</p>
+<ul>
+    <li><strong>发出邀请。</strong>选择“制作邀请卡”时，桌面会联网申请邀请码，即使最后没有分享。卡片的二维码和分享链接含此码，收到或转发链接的人及 Google Play 可见。邀请码自签发起 7 天内可用于新用户绑定，可能在多张卡上复用。参与期间，桌面会查询你的累计奖励和回访人数，不向你提供好友身份或他们打开的应用。</li>
+    <li><strong>收到邀请。</strong>桌面先在本机检查安装渠道和本次安装是否为更新。仅当你在首次打开时同意参与，邀请功能才会向 Google Play 查询安装来源。匹配到邀请后，桌面向邀请服务发送邀请码、链接点击时间和安装开始时间，用于核验。网络异常时可在本机暂存这三项以重试，核验完成或停止参与时清除待处理记录。</li>
+    <li><strong>谁获得奖励。</strong>新用户从邀请卡安装、同意参与并通过核验后，邀请人可获 15 天 Pro 全主题体验。绑定后，当受邀人从本桌面成功打开当前个人资料中的应用时，桌面可发送启动信号。服务端首次收到有效信号后，严格超过 7 × 24 小时再收到一次有效启动信号，邀请人可再获 15 天。信号不含所打开应用的名称、包名或内容。确认第二次奖励后，本次邀请的启动信号停止发送。奖励不改变已有付费期限。</li>
+</ul>
+<p><strong>核验与防重复。</strong>参与后，桌面通过 HTTPS 向邀请服务发送随机生成的安装凭证，以及用本应用包名和 Android 为当前设备、系统用户及应用签名分配的标识计算出的摘要。原始 Android ID 留在设备上。摘要可能在重装后保持相同，用于防止重复领奖。启用硬件验证的版本还会发送请求时间、请求签名和 Android 硬件密钥证明证书链，供服务端核对请求、应用包名和签名、密钥来源及设备启动安全状态。证书可能包含应用版本、系统版本和安全补丁信息。验证服务可从 Google 获取公开的信任根和吊销信息，无需在查询中附带你的邀请或安装数据。签名私钥保留在 Android 密钥库中。</p>
+<p><strong>处理与保存。</strong>我们使用 Cloudflare Workers 处理邀请请求，使用 D1 保存安装凭证的摘要、再次计算的设备标识摘要、邀请码及归属、签发和登记时间、邀请绑定关系、首次有效使用时间、最近一次签名的启动时间、符合条件的回访时间及奖励状态。未通过绑定的请求也可能留下防重复登记。邀请业务表不保存明文凭证、请求签名、完整证明链、原始安装来源字符串、点击和安装时间、应用清单或每次打开应用的明细。Cloudflare 在传输和安全防护中可能处理 IP 地址等网络数据，详见 <a href="https://www.cloudflare.com/privacypolicy/">Cloudflare 隐私政策</a>。</p>
+<h2 id="delete-invites-zh">停止参与与删除邀请数据</h2>
+<p>在“分享有礼”中打开“邀请好友 · 查看奖励”，选择“停止参与”，可停止本机后续邀请请求和启动信号，并清除待处理邀请、当前邀请码和进度缓存。停止参与不撤回已分享的卡片。重新制卡不会恢复受邀方的启动信号，恢复需要另行同意。安装凭证、已绑定状态和已到账权益等本机记录可能保留至清除应用存储空间或卸载。</p>
+<p>为核验后续回访、同步奖励及防止重装重复领取，服务端记录没有统一的自动删除期限。邀请码到期、停止参与或卸载不会自动删除这些记录。可发送邮件至 <a href="mailto:xbstyles@gmail.com">xbstyles@gmail.com</a> 请求删除邀请数据，请注明以太桌面、你是邀请人还是受邀人及大致参与日期。如有邀请码，可提供以协助查找。我们会使用你的来信地址和提供的信息处理请求并回复。请勿发送安装凭证、原始设备标识或密钥。我们可能需要进一步核实请求归属。删除相关记录可能影响尚未结算的奖励，备份副本按服务商的保留周期更新。</p>
 
 <h2>配置导出与系统备份</h2>
 <p>你可以将桌面配置导出到系统文件选择器中指定的位置。<strong>导出文件未加密。</strong>文件可包含个人资料中可见的应用标识、文件夹和分类名称、置顶位置、快捷栏、手势及外观。不会导出隐藏应用名单、其他资料中的应用、PIN、使用历史、购买和体验记录、权限或个人图片。请留意自定义名称中可能含有的个人信息。</p>
@@ -73,7 +86,7 @@
 </div>
 
 <div class="en" id="en" lang="en">
-<nav aria-label="Language"><a href="#zh" lang="zh-CN">中文</a><a href="#en">English</a></nav>
+<nav aria-label="Language"><a href="#zh" lang="zh-CN">中文</a><a href="#en">English</a><a href="#invites-en">Referrals</a><a href="#delete-invites-en">Delete referral data</a></nav>
 <h1>Aether Launcher Privacy Policy</h1>
 <p class="updated">Aether Launcher 3.5.0 · Updated December 29, 2026</p>
 <p>Aether processes the app list, home screen searches and layouts on your device. You can find and open apps without enabling weather, notification access or usage diagnostics. This policy explains what stays on your device and when other services receive data.</p>
@@ -89,8 +102,21 @@
 
 <h2>Style cards and theme trials</h2>
 <p>Aether creates cards locally using built-in artwork, theme and layout names, and a QR code linking to Google Play. Cards exclude your actual app icons, app list, wallpaper and notifications.</p>
-<p>When you tap Share card, Aether caches an image and passes it to the Android share sheet with setup instructions and a store link. The app you select can read the image temporarily and may save a copy. Aether does not read recipient lists or check delivery or installs. On subsequent exports, Aether attempts to remove cached card images older than 24 hours. You can also clear the app cache in Android settings.</p>
-<p>After making a card, eligible users can claim a one-time 48-hour trial of all themes. Sharing is optional. No purchase is required and the trial does not renew. Aether stores the claim status and expiry locally to calculate time left and prevent repeat claims during this installation.</p>
+<p>When you tap Share card, Aether caches an image and passes it to the Android share sheet with setup instructions and a store link. The app you select can read the image temporarily and may save a copy. Aether does not read recipient lists or check message delivery. Regular cards have no invite code and do not track friends’ installations. On subsequent exports, Aether attempts to remove cached card images older than 24 hours. You can also clear the app cache in Android settings.</p>
+<p>After making a regular card, eligible users can claim a one-time 48-hour trial of all themes. Sharing is optional. No purchase is required and the trial does not renew. Aether stores the claim status and expiry locally to calculate time left and prevent repeat claims during this installation.</p>
+
+<h2 id="invites-en">Optional referral rewards</h2>
+<p><strong>Only versions supporting referrals offer this feature.</strong> You can skip it and still use the launcher, make regular cards and claim an eligible card trial. Referrals and Usage &amp; diagnostics are separate choices. The referral feature does not read your app list, contacts or advertising ID.</p>
+<ul>
+    <li><strong>Inviting a friend.</strong> Choosing Create invite card requests a code online, even if you never share the card. The QR code and link contain the code, which is visible to anyone receiving or forwarding the link and to Google Play. A code can be used to register new referrals for 7 days from issue and may appear on more than one card. While you participate, Aether checks your reward totals and return counts. You do not receive friends’ identities or details of the apps they open.</li>
+    <li><strong>Receiving an invitation.</strong> Aether checks the installer and update status locally. Only if you opt in on first open does the referral feature request referral information from Google Play. When it finds a matching invitation, Aether sends the code, link click time and installation start time to the referral service for verification. It may keep these three values locally to retry after a network error and clears the pending record when verification finishes or you stop participating.</li>
+    <li><strong>Who earns the reward.</strong> When a new user installs from the card, opts in and passes verification, the sender can earn 15 days of Pro themes. Once linked, the recipient’s device may send a signal when they successfully open an app in the current profile from Aether. The sender can earn another 15 days if the service receives another qualifying launch signal more than 7 full days after the first. Signals exclude the opened app’s name, package ID and contents. Once the second reward is confirmed, signals for this referral stop. Rewards do not change paid terms.</li>
+</ul>
+<p><strong>Verification and duplicate prevention.</strong> After you opt in, Aether sends the referral service a random installation credential and a hash over Aether’s package name and an Android identifier scoped to the device, Android user and app signing key. Requests use HTTPS. The original Android ID stays on your device. The hash can remain the same after reinstallation and helps prevent repeat claims. Versions with hardware verification also send a request timestamp, signature and Android hardware key attestation certificate chain so the service can check the request, app package and signing identity, key origin and device boot security. Certificates can include app and OS versions and security patch information. The service can retrieve public trust roots and revocation data from Google without including your invite or installation data in that lookup. The private signing key stays in Android Keystore.</p>
+<p><strong>Processing and storage.</strong> We use Cloudflare Workers to process referral requests. D1 stores a hash of the installation credential, a second hash of the device identifier digest, invite codes and their owners, issue and registration times, referral links between installations, first qualifying use, most recent signed launch time, qualifying return time and reward status. An unsuccessful registration may still create a duplicate-prevention record. The referral tables do not store plain credentials, request signatures, full certificate chains, the original referrer string, click or install times, your app list or a history of every app launch. Cloudflare may process network information such as your IP address for delivery and security. See the <a href="https://www.cloudflare.com/privacypolicy/">Cloudflare Privacy Policy</a>.</p>
+<h2 id="delete-invites-en">Stopping and deleting referral data</h2>
+<p>In Share &amp; rewards, open Invite friends · Rewards and choose Stop participating to stop future referral requests and launch signals from this device. This clears pending referral data, the current invite code and cached progress. It does not recall cards already shared. Creating a new card does not restart launch signals as a recipient. Resuming them requires separate consent. Local records such as the installation credential, linked status and credited rewards may remain until you clear app storage or uninstall.</p>
+<p>Server records have no fixed automatic deletion period because they support later returns, reward syncing and duplicate prevention across reinstalls. Code expiry, stopping participation and uninstalling do not automatically delete those records. To request deletion of referral data, email <a href="mailto:xbstyles@gmail.com">xbstyles@gmail.com</a> with the name Aether Launcher, whether you sent or received an invitation and the approximate date. Include the invite code if available to help locate the records. We use your email address and the information you provide to handle your request and reply. Never send an installation credential, raw device ID or key. We may need further information to verify your request. Deletion can affect pending rewards. Backup copies rotate according to the provider’s retention schedule.</p>
 
 <h2>Exported settings and Android backups</h2>
 <p>You can export your setup to a location you select in the system file picker. <strong>The exported file is unencrypted.</strong> It may include identifiers of visible apps in your personal profile, folder and category names, pinned positions, Quick access, gestures and appearance settings. It excludes hidden app lists, apps in other profiles, PINs, usage history, purchase and trial records, permissions and personal images. Custom names may contain personal information.</p>
